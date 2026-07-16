@@ -1,0 +1,46 @@
+package Entity;
+
+public class Student {
+    private String name;
+    private int age;
+    private int id;
+
+    private static int nextId = 1;
+
+
+    public Student(String name, int age) {
+        this.name = name;
+        this.age = age;
+        this.id = nextId++;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    @Override
+    public String toString() {
+        return """ 
+                Student
+                    name: %s
+                    Age: %d
+                    Id : %d
+                """.formatted(name,age,id);
+    }
+}
